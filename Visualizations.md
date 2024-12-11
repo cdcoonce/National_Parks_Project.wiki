@@ -128,3 +128,45 @@ To group parks for easier trip planning and sub-regional analysis.
 
 - Clustering simplifies trip planning by grouping nearby parks.
 - Clusters align well with regional boundaries and geographic features.
+
+---
+
+### 6. Optimized Routes (TSP)
+
+#### Description:
+
+Maps showing the shortest routes to visit parks within each cluster, calculated using the Traveling Salesman Problem (TSP). Lines between parks represent optimized paths for efficient travel.
+
+#### Purpose:
+
+To provide practical itineraries for visiting multiple parks in a single trip.
+
+#### Visualization:
+
+![TSPRouteOptimizationPlot](https://github.com/user-attachments/assets/e69b320f-59fd-4d5c-85dc-c33c4c51d45f)
+
+## Insights:
+
+- Routes minimize travel time between parks within each cluster.
+- Clustering helps focus trips on manageable regions without excessive travel.
+
+---
+
+### 7. Subclustered Parks with Refined Routes
+
+#### Description:
+
+Subclusters were created to refine routes further for larger clusters. This visualization displays the refined clusters and their associated optimized routes.
+
+#### Purpose:
+
+To ensure travel efficiency for areas with a high concentration of parks.
+
+#### Visualization:
+
+![TSPClusteredRouteOptimizationPlot](https://github.com/user-attachments/assets/d2c88281-801f-4d9b-80d4-e0c35603d695)
+
+## Insights:
+
+- Subclusters create even more precise itineraries for high-density areas.
+- Route refinement saves significant travel time in regions like California and the Rockies.
