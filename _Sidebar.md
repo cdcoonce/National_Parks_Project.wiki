@@ -1,7 +1,7 @@
 Table of Contents
 
 1. [Overview](https://github.com/cdcoonce/National_Parks_Project/wiki)
-2. [Getting Started](https://github.com/cdcoonce/National_Parks_Project/wiki/_new#getting-started)
+2. [Getting Started](https://github.com/cdcoonce/National_Parks_Project/wiki/getting-started](https://github.com/cdcoonce/National_Parks_Project/wiki/Getting-Started))
 3. [Data Sources](https://github.com/cdcoonce/National_Parks_Project/wiki/_new#data-sources)
 4. [Analysis Workflow](https://github.com/cdcoonce/National_Parks_Project/wiki/_new#analysis-workflow)
 5. [Visualizations](https://github.com/cdcoonce/National_Parks_Project/wiki/_new#visualizations)
