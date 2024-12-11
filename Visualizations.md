@@ -122,7 +122,7 @@ To group parks for easier trip planning and sub-regional analysis.
 
 #### Visualization:
 
-![ClusteredParksByDistance](https://github.com/user-attachments/assets/bbb299e6-755e-480e-af57-be5c35a7ac0c)
+![ClusteredParksByDistance](https://github.com/user-attachments/assets/41299a91-3ede-4910-b072-8abed0cfd52d)
 
 ## Insights:
 
