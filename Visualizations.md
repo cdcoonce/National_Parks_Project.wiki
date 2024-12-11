@@ -88,4 +88,42 @@ To pinpoint which individual parks are the biggest attractions and where they ar
 
 ---
 
+### 5. Routes from Helena, MT to National Parks
 
+#### Description:
+
+A map that follows the shortest routes from Helena, MT, to each national park in the western United States.
+
+#### Purpose:
+
+To gain insights into the routes and distance from my hometown to each national park.  
+
+#### Visualization:
+
+![RouteToParksByDistance](https://github.com/user-attachments/assets/4264744a-c0b0-4fc6-bc1b-738ef8dbed88)
+
+## Insights:
+
+- There are 4 - 5 main roads that lead to groupings of parks.
+- Based on the prevalence of "branching" in the farther-distanced parks, I may need to visit parks in groups to reduce the total miles driven.
+
+---
+
+### 6. Clustered Parks
+
+#### Description:
+
+A map showing parks grouped into clusters based on geographic proximity. Each cluster is assigned a unique color to visualize its boundaries.
+
+#### Purpose:
+
+To group parks for easier trip planning and sub-regional analysis.
+
+#### Visualization:
+
+![ClusteredParksByDistance](https://github.com/user-attachments/assets/bbb299e6-755e-480e-af57-be5c35a7ac0c)
+
+## Insights:
+
+- Clustering simplifies trip planning by grouping nearby parks.
+- Clusters align well with regional boundaries and geographic features.
