@@ -58,7 +58,7 @@ To geographically represent state-level visitation and identify hotspots for nat
 
 #### Visualization:
 
-![Heatmap of The Western States](https://github.com/user-attachments/assets/06a519f2-ff40-4bfb-a6bc-a6fe38632f78)
+![HeatmapWesternStates](https://github.com/user-attachments/assets/cfb5592c-bde4-4ae3-b553-00519ff72bf5)
 
 ## Insights:
 
@@ -164,8 +164,7 @@ To ensure travel efficiency for areas with a high concentration of parks.
 
 #### Visualization:
 
-![TSPClusteredRouteOptimizationPlot](https://github.com/user-attachments/assets/fa2adf9e-63b9-4dbe-9bfc-b9d563a02b8b)
-
+![TSPClusteredRouteOptimizationPlot](https://github.com/user-attachments/assets/a17183fa-815b-4544-a893-69a9b28498e3)
 
 ## Insights:
 
