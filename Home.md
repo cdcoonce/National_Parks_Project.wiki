@@ -74,12 +74,7 @@ cd national-parks-project
 
 # Visualizations
 
-### Examples:
-
-1. Total Visitation Trends (1904–2016):
-2. Heatmap of State Visitation:
-3. Clustered National Parks:
-4. Optimized Routes for Park Visits:
+See the page on visualizations.
 
 # Clustering and Route Optimization
 
@@ -92,10 +87,6 @@ cd national-parks-project
 
 - TSP was solved for each cluster using the TSP package in R.
 - Routes were visualized on a map to highlight efficient park visits.
-
-Code Highlights:
-
-Key scripts for clustering and route optimization can be found in the [Clustering and TSP Section](https://github.com/cdcoonce/National_Parks_Project/wiki/Home/#analysis-workflow).
 
 # Future Enhancements
 
