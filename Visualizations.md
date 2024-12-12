@@ -42,7 +42,7 @@ To compare and contrast visitation trends across different regions and understan
 
 - The Pacific West region shows the highest overall visitation.
 - The Intermountain region has seen significant growth in recent decades.
-- The Midwest region has relatively stable but lower visitation numbers compared to the other regions.
+- The Midwest region has much lower visitation numbers compared to the other regions.
 
 ---
 
