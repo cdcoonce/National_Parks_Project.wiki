@@ -143,7 +143,7 @@ To provide practical itineraries for visiting multiple parks in a single trip.
 
 #### Visualization:
 
-![TSPRouteOptimizationPlot](https://github.com/user-attachments/assets/e69b320f-59fd-4d5c-85dc-c33c4c51d45f)
+![TSPRouteOptimizationPlot](https://github.com/user-attachments/assets/d60c9965-699a-4cec-bb0b-88865fc8fdc2)
 
 ## Insights:
 
@@ -164,7 +164,8 @@ To ensure travel efficiency for areas with a high concentration of parks.
 
 #### Visualization:
 
-![TSPClusteredRouteOptimizationPlot](https://github.com/user-attachments/assets/d2c88281-801f-4d9b-80d4-e0c35603d695)
+![TSPClusteredRouteOptimizationPlot](https://github.com/user-attachments/assets/fa2adf9e-63b9-4dbe-9bfc-b9d563a02b8b)
+
 
 ## Insights:
 
