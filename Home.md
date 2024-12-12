@@ -74,7 +74,7 @@ cd national-parks-project
 
 # Visualizations
 
-See the page on visualizations.
+See the page on [visualizations](https://github.com/cdcoonce/National_Parks_Project/wiki/Visualizations).
 
 # Clustering and Route Optimization
 
